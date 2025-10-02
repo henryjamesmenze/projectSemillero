@@ -194,6 +194,7 @@ export default function TempTimeGraph() {
           </div>
         )}
       </div>
+      <p>Derechos Reservados Henry y grupo de semillero</p>
     </div>
   );
 }
